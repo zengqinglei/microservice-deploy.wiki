@@ -24,7 +24,7 @@
 
 #### 1. [微服务系列介绍](微服务系列介绍)
 #### 2. [搭建服务器(cenos + ubuntu)环境](doc/2.environment-config.md)
-#### 3. [搭建docker,docker-compose环境](doc/3.docker-environment.md)
+#### 3. [搭建docker,docker-compose环境](Docker-环境搭建)
 #### 4. [负载集群及高可用(keepalived + nginx)](doc/4.cluster-highavailability.md)
 #### 5. [搭建consul集群服务发现、注册、健康检查环境](doc/5.deploy-consul.md)
 #### 6. [搭建mysql，sqlserver数据库环境](doc/6.database-environment.md)
