@@ -23,9 +23,9 @@
 由于文章中涉及内容较多，所以其中如设计docker构建、配置等复杂教程都会引导大家去[github](https://github.com/zengqinglei?tab=repositories)查看详情，大家注意一下引导链接地址，文章中尽可能通过简要的原理及对于微服务架构的作用配合图讲解，让文章更加通俗易懂。
 
 #### 1. [微服务系列介绍](1.微服务系列介绍)
-#### 2. [搭建服务器(cenos + ubuntu)环境](2.微服务系列之服务器环境搭建)
+#### 2. [搭建服务器(cenos + ubuntu)环境](2.服务器环境搭建)
 #### 3. [搭建docker,docker-compose环境](3.Docker-环境搭建)
-#### 4. [负载集群及高可用(keepalived + nginx)](doc/4.cluster-highavailability.md)
+#### 4. [负载集群及高可用(keepalived + nginx)](4.负载集群及高可用)
 #### 5. [搭建consul集群服务发现、注册、健康检查环境](doc/5.deploy-consul.md)
 #### 6. [搭建mysql，sqlserver数据库环境](doc/6.database-environment.md)
 #### 7. [搭建携程Apollo集群统一配置中心](doc/7.service-configurationcenter.md)
