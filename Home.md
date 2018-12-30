@@ -7,6 +7,8 @@
 
 ## 实践部署架构图
 
+**实践源码**：https://github.com/zengqinglei/microservice-deploy
+
 为了更加接近生产环境的部署方式，我们使用vmware创建如下几台主机：
 
 1. centos-02：192.168.0.102 应用集群节点-2
